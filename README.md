@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**priyansh-iit09/priyansh-iit09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Priyanshi 👩‍💻
 
-Here are some ideas to get you started:
+**Data Scientist • Data Analytics Explorer • Lifelong Learner**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=40&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=80&lines=Data+Scientist" alt="Data Scientist"/>
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=py,mysql,sklearn,git,github,vscode" alt="Python, MySQL, scikit-learn, Git, GitHub, VS Code"/>
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=priyansh-iit09&theme=tokyonight" alt="stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=priyansh-iit09&theme=tokyonight" alt="languages"/>
+
+<img src="https://streak-stats.demolab.com?user=priyansh-iit09&theme=tokyonight&hide_border=true" alt="streak"/>
+
+</div>
+
+---
+
+## 🌌 Contribution Galaxy
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyansh-iit09&theme=github_dark" alt="contributions"/>
+
+<img src="./priyanshi.svg" width="100%" alt="Priyanshi"/>
+
+</div>
+
+<p align="center">📫 <a href="mailto:p9785792@gmail.com">p9785792@gmail.com</a></p>
